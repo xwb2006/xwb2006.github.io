@@ -100,6 +100,12 @@ window.SITE_DATA = {
         label: { en: "GitHub", zh: "GitHub" },
         url: "https://github.com/xwb2006",
         icon: "github"
+      },
+      {
+        id: "research-portfolio",
+        label: { en: "Research Portfolio", zh: "研究作品集" },
+        url: "https://xwb2006.github.io/research/",
+        icon: "portfolio"
       }
       // 以后有链接时取消下面注释即可自动显示：
       // {
