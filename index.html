@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wenbo Xie (谢文博) · Academic Homepage</title>
+  <meta name="description" content="Academic homepage of Wenbo Xie (谢文博), AI undergraduate at Renmin University of China and undergraduate researcher at Gaoling School of Artificial Intelligence." />
+
+  <!-- Non-blocking serif/sans enhancement with instant system fallback -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-name" id="brand-name">Wenbo Xie</span>
+        <span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation"></nav>
+
+      <div class="topbar-controls">
+        <div class="lang-toggle" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="zh">中文</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle Light/Dark Theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main 2-Column Layout -->
+  <div class="page-shell" id="top">
+    <!-- Left Sticky Profile Sidebar -->
+    <aside class="sidebar">
+      <div class="profile-card" id="profile-card"></div>
+    </aside>
+
+    <!-- Right Academic Content -->
+    <main class="content">
+      <section class="section" id="about">
+        <div class="section-header">
+          <h2 class="section-title" data-heading="about"></h2>
+        </div>
+        <div class="about-body" id="about-body"></div>
+        <div class="interests-block">
+          <div class="sub-label" data-heading="interests"></div>
+          <div class="tag-list" id="interests-list"></div>
+        </div>
+      </section>
+
+      <section class="section" id="news">
+        <div class="section-header">
+          <h2 class="section-title" data-heading="news"></h2>
+        </div>
+        <ul class="news-list" id="news-list"></ul>
+        <button type="button" class="text-link-btn" id="news-toggle" hidden></button>
+      </section>
+
+      <section class="section" id="research">
+        <div class="section-header">
+          <h2 class="section-title" data-heading="research"></h2>
+        </div>
+        <div class="filter-bar" id="research-filters" role="tablist"></div>
+        <div class="card-stack" id="research-list"></div>
+      </section>
+
+      <section class="section" id="publications">
+        <div class="section-header">
+          <h2 class="section-title" data-heading="publications"></h2>
+        </div>
+        <div class="card-stack" id="publications-list"></div>
+      </section>
+
+      <section class="section" id="education">
+        <div class="section-header">
+          <h2 class="section-title" data-heading="education"></h2>
+        </div>
+        <div class="card-stack" id="education-list"></div>
+      </section>
+
+      <section class="section" id="honors">
+        <div class="section-header">
+          <h2 class="section-title" data-heading="honors"></h2>
+        </div>
+        <div class="honor-list" id="honors-list"></div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-header">
+          <h2 class="section-title" data-heading="skills"></h2>
+        </div>
+        <div class="skills-grid" id="skills-list"></div>
+      </section>
+
+      <section class="section" id="activities">
+        <div class="section-header">
+          <h2 class="section-title" data-heading="activities"></h2>
+        </div>
+        <div class="activity-list" id="activities-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <span id="footer-copy"></span>
+    <span id="footer-updated"></span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
