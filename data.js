@@ -72,7 +72,7 @@ window.SITE_DATA = {
       en: "谢文博",
       zh: "Wenbo Xie"
     },
-    avatar: "assets/avatar.jpeg",
+    avatar: "assets/avatar.jpeg?v=2",
     role: {
       en: "B.Eng. Student in Artificial Intelligence (Class of 2028)",
       zh: "人工智能专业本科生（2028 届）"

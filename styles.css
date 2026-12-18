@@ -281,7 +281,7 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 16%;
+  object-position: 42% center;
 }
 
 .profile-identity h1 {
