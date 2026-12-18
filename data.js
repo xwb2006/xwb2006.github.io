@@ -58,8 +58,8 @@ window.SITE_DATA = {
       all: { en: "All", zh: "全部" }
     },
     footer: {
-      en: "Built with clean static HTML/CSS/JS · Hosted on GitHub Pages",
-      zh: "基于纯静态 HTML/CSS/JS 构建 · 托管于 GitHub Pages"
+      en: "Built with clean static HTML/CSS/JS",
+      zh: "基于纯静态 HTML/CSS/JS 构建"
     }
   },
 
@@ -126,14 +126,14 @@ window.SITE_DATA = {
   about: {
     paragraphs: {
       en: [
-        "I am an undergraduate student majoring in <strong>Artificial Intelligence</strong> (Class of 2028) at <strong>Renmin University of China (RUC)</strong>. Since November 2025, I have been conducting undergraduate research in <strong>Assoc. Prof. Yankai Lin's</strong> group at the <strong>Gaoling School of Artificial Intelligence (GSAI)</strong>.",
+        "An undergraduate student majoring in <strong>Artificial Intelligence</strong> (Class of 2024) at <strong>Renmin University of China (RUC)</strong>. Since November 2025, I have been conducting undergraduate research in <strong>Assoc. Prof. Yankai Lin's</strong> group at the <strong>Gaoling School of Artificial Intelligence (GSAI)</strong>.",
         "My current research focuses on <strong>LLM Agents</strong>—specifically memory lifecycle management, dependency repair under incomplete provenance, experience memory calibration with prefix-cache hierarchical routing, and rigorous evaluation / data auditing for interactive agent training environments.",
-        "Beyond research, I enjoy bridging algorithmic rigor with practical engineering and interdisciplinary applications, including mathematical modeling and AI for Psychology (AI4PSYC). I am actively looking for <strong>research collaborations</strong> and <strong>internships</strong> in Machine Learning, AI Data & Evaluation Engineering, and AI Product."
+        "Beyond research, I enjoy bridging algorithmic rigor with practical engineering and interdisciplinary applications, including mathematical modeling and AI for sth. (AI4). I am actively looking for <strong>research collaborations</strong> and <strong>internships</strong> in Machine Learning, AI Data & Evaluation Engineering, and AI Product."
       ],
       zh: [
-        "我是<strong>中国人民大学人工智能专业</strong> 2028 届本科生。自 2025 年 11 月起，我在<strong>高瓴人工智能学院林衍凯副教授</strong>科研团队担任课题组成员，开展大模型与智能体方向本科科研。",
+        "<strong>中国人民大学人工智能专业</strong> 2024 届本科生。自 2025 年 11 月起，我在<strong>高瓴人工智能学院林衍凯副教授</strong>科研团队担任课题组成员，开展大模型与智能体方向本科科研。",
         "我目前的研究重点聚焦于 <strong>LLM Agent（大语言模型智能体）</strong>，涵盖 Agent 记忆生命周期管理与不完整依赖修复、面向交互式工具调用环境的经验记忆校准与前缀缓存分层路由，以及交互式训练环境的准入审查、验证器（Verifier/Oracle）契约与盲化数据审计。",
-        "除科研外，我关注算法理论、数据评测工程与跨学科场景的落地结合（包括数学建模优化与 AI+心理学探索），目前欢迎<strong>机器学习、AI 数据与评测训练、AI 产品</strong>等方向的实习与科研交流机会。"
+        "除科研外，我关注算法理论、数据评测工程与跨学科场景的落地结合（包括数学建模优化与 AI+探索），目前欢迎<strong>机器学习、AI 数据与评测训练、AI 产品</strong>等方向的实习与科研交流机会。"
       ]
     },
     interests: [
