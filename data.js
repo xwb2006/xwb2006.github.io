@@ -74,8 +74,8 @@ window.SITE_DATA = {
     },
     avatar: "assets/avatar.jpeg?v=2",
     role: {
-      en: "B.Eng. Student in Artificial Intelligence (Class of 2024)",
-      zh: "人工智能专业本科生（2024 届）"
+      en: "B.Eng. Student in Artificial Intelligence (2024 Cohort)",
+      zh: "人工智能专业 2024 级本科生"
     },
     affiliation: {
       en: "Renmin University of China",
@@ -126,14 +126,14 @@ window.SITE_DATA = {
   about: {
     paragraphs: {
       en: [
-        "An undergraduate student majoring in <strong>Artificial Intelligence</strong> (Class of 2024) at <strong>Renmin University of China (RUC)</strong>. Since November 2025, I have been conducting undergraduate research in <strong>Assoc. Prof. Yankai Lin's</strong> group at the <strong>Gaoling School of Artificial Intelligence (GSAI)</strong>.",
-        "My current research focuses on <strong>LLM Agents</strong>—specifically memory lifecycle management, dependency repair under incomplete provenance, experience memory calibration with prefix-cache hierarchical routing, and rigorous evaluation / data auditing for interactive agent training environments.",
-        "Beyond research, I enjoy bridging algorithmic rigor with practical engineering and interdisciplinary applications, including mathematical modeling and AI for sth. (AI4). I am actively looking for <strong>research collaborations</strong> and <strong>internships</strong> in Machine Learning, AI Data & Evaluation Engineering, and AI Product."
+        "Undergraduate student in <strong>Artificial Intelligence</strong> (2024 Cohort) at <strong>Renmin University of China (RUC)</strong>; undergraduate researcher in <strong>Assoc. Prof. Yankai Lin's</strong> group at the <strong>Gaoling School of Artificial Intelligence (GSAI)</strong> since November 2025.",
+        "Current research focuses on <strong>LLM Agents</strong>—covering memory lifecycle management, dependency repair under incomplete provenance, experience memory calibration with prefix-cache hierarchical routing, and rigorous evaluation & data auditing for interactive agent training environments.",
+        "Work spans algorithmic foundations, data evaluation engineering, and interdisciplinary applications including mathematical modeling and <strong>AI for X (AI4X)</strong>. Open to <strong>research collaborations</strong> and <strong>internships</strong> in Machine Learning, AI Data & Evaluation Engineering, and AI Product."
       ],
       zh: [
-        "<strong>中国人民大学人工智能专业</strong> 2024 届本科生。自 2025 年 11 月起，我在<strong>高瓴人工智能学院林衍凯副教授</strong>科研团队担任课题组成员，开展大模型与智能体方向本科科研。",
-        "我目前的研究重点聚焦于 <strong>LLM Agent（大语言模型智能体）</strong>，涵盖 Agent 记忆生命周期管理与不完整依赖修复、面向交互式工具调用环境的经验记忆校准与前缀缓存分层路由，以及交互式训练环境的准入审查、验证器（Verifier/Oracle）契约与盲化数据审计。",
-        "除科研外，我关注算法理论、数据评测工程与跨学科场景的落地结合（包括数学建模优化与 AI+探索），目前欢迎<strong>机器学习、AI 数据与评测训练、AI 产品</strong>等方向的实习与科研交流机会。"
+        "<strong>中国人民大学人工智能专业</strong> 2024 级本科生。2025 年 11 月起加入<strong>高瓴人工智能学院林衍凯副教授</strong>科研团队担任课题组成员，开展大模型与智能体方向本科科研。",
+        "研究聚焦 <strong>LLM Agent（大语言模型智能体）</strong>，涵盖 Agent 记忆生命周期管理与不完整依赖修复、面向交互式工具调用环境的经验记忆校准与前缀缓存分层路由，以及交互式训练环境的准入审查、验证器（Verifier/Oracle）契约与盲化数据审计。",
+        "注重算法理论、数据评测工程与跨学科场景的落地结合（涵盖数学建模优化与 <strong>AI+跨学科（AI4X）</strong>探索）；欢迎<strong>机器学习、AI 数据与评测训练、AI 产品</strong>等方向的科研交流与实习机会。"
       ]
     },
     interests: [
@@ -141,7 +141,7 @@ window.SITE_DATA = {
       { en: "Prefix-Cache Routing & Calibration", zh: "经验校准与前缀缓存路由" },
       { en: "Agent Evaluation & Data Auditing", zh: "交互式评测与数据审计" },
       { en: "Machine Learning & Statistical Modeling", zh: "机器学习与统计建模" },
-      { en: "Multimodal AI4Science / AI4PSYC", zh: "多模态融合与 AI+心理学" }
+      { en: "Multimodal AI4X", zh: "多模态融合与 AI+跨学科" }
     ]
   },
 
@@ -382,8 +382,8 @@ window.SITE_DATA = {
         zh: "中国人民大学"
       },
       degree: {
-        en: "B.Eng. in Artificial Intelligence (Class of 2028)",
-        zh: "人工智能 · 工学学士（2028 届）"
+        en: "B.Eng. in Artificial Intelligence (2024 Cohort)",
+        zh: "人工智能 · 工学学士（2024 级）"
       },
       period: "2024.09 – 2028.06",
       location: { en: "Beijing, China", zh: "北京" },
